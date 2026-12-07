@@ -28,3 +28,5 @@ COPY run.py ./
 USER appuser
 EXPOSE 3002
 CMD ["python", "run.py"]
+
+MAINTAINER test-error
